@@ -1,7 +1,7 @@
 import java.util.Arrays;
 import java.util.Random;
 import java.util.Scanner;
-
+//test commit
 public class ArrayUtils {
     static final Scanner sc = new Scanner(System.in);
     private static final Random RAND = new Random();
