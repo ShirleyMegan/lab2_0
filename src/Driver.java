@@ -2,7 +2,7 @@ public class Driver {
     public static void main(String[] args) {
         int[] arr = ArrayUtils.fillArray();
         ArrayUtils.printList(arr);
-//test commit
+//test
 
         int pos = ArrayUtils.linearSearch(arr);
         System.out.println("linearSearch returned: " + pos);
